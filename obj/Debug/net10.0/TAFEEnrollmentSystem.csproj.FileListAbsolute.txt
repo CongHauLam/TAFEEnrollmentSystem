@@ -1,0 +1,14 @@
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/bin/Debug/net10.0/TAFEEnrollmentSystem
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/bin/Debug/net10.0/TAFEEnrollmentSystem.deps.json
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/bin/Debug/net10.0/TAFEEnrollmentSystem.runtimeconfig.json
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/bin/Debug/net10.0/TAFEEnrollmentSystem.dll
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/bin/Debug/net10.0/TAFEEnrollmentSystem.pdb
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.GeneratedMSBuildEditorConfig.editorconfig
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.AssemblyInfoInputs.cache
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.AssemblyInfo.cs
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.csproj.CoreCompileInputs.cache
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.dll
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/refint/TAFEEnrollmentSystem.dll
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.pdb
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/TAFEEnrollmentSystem.genruntimeconfig.cache
+/Users/brendon/Documents/ICTPRG547-CongHauLam/TAFEEnrollmentSystem/obj/Debug/net10.0/ref/TAFEEnrollmentSystem.dll
